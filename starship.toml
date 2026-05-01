@@ -1,0 +1,37 @@
+scan_timeout = 1000
+add_newline = true
+
+# Two-line prompt - first line shows os and location, second line shows input
+format = """
+╭─$os$username${env_var.DIR_ICON}$directory$git_branch
+╰─ $character """
+
+[os]
+disabled = false
+style = "bold white"
+format = "[ $symbol ]($style) "
+
+[os.symbols]
+Windows = ""
+Ubuntu = ""
+Arch = ""
+
+[username]
+disabled = false
+format = "[$user ]($style) "
+style_user = "bold yellow"
+show_always = true
+
+[directory]
+format = "[ $path ]($style) "
+style = "bold cyan"
+truncation_length = 1
+
+[env_var.DIR_ICON]
+format="[$env_value ]($style)"
+style = "bold"
+
+[git_branch]
+symbol = ""
+format = '$symbol [$branch]($style) '
+style = "bold orange"
