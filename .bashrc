@@ -10,6 +10,4 @@ update_dir_icon() {
   fi
 }
 
-PROMPT_COMMAND="update_dir_icon;$PROMPT_COMMAND"
-
 # -- REST OF SCRIPTS --
